@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wedding Invitation</title>
+    <link
+      rel="icon"
+      href="https://www.svgrepo.com/show/214817/wedding-marry.svg"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM"
+      crossorigin="anonymous"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- SimplyCountdown.js -->
+    <link rel="stylesheet" href="countdown/simplyCountdown.theme.default.css" />
+    <script src="countdown/simplyCountdown.min.js"></script>
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+
+    <!-- CSS path -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <section
+      id="hero"
+      class="hero w-100 h-100 p-3 mx-auto text-center d-flex justify-content-center align-items-center text-white"
+    >
+      <main>
+        <h4>To our beloved family and friends,</h4>
+        <p>Two hearts, one love, one beautiful journey ahead...</p>
+        <h1>LEENA & PRASAD</h1>
+        <p>Our sacred union begins in:</p>
+        <!-- Letak sini sbb nk display countdown sini -->
+        <div class="simply-countdown"></div>
+        <a href="#home" class="btn btn-lg mt-4" onClick="enableScroll()"
+          >See Invitation</a
+        >
+      </main>
+    </section>
+
+    <!-- OffCanvas NavBar-->
+    <nav class="navbar navbar-expand-md bg-transparent sticky-top mynavbar">
+      <div class="container">
+        <img src="img/header_logo.png" alt="Header" class="header-logo" />
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+          aria-controls="offcanvasNavbar"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          aria-labelledby="offcanvasNavbarLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Zul</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="offcanvas"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <div class="navbar-nav ms-auto">
+              <a class="nav-link" href="#home">Home</a>
+              <a class="nav-link" href="#info">Info</a>
+              <a class="nav-link" href="#story">Story</a>
+              <a class="nav-link" href="#gallery">Gallery</a>
+              <a class="nav-link" href="#rsvp">RSVP</a>
+              <a class="nav-link" href="#gifts">Gifts</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="home">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 text-center">
+            <h2>A Sacred Union of Love</h2>
+            <h3>Held on November 23, 2025 at Treebo Greenpark Hotel, Goa</h3>
+            <p>
+              With great joy and gratitude, we invite you to join us in
+              celebrating our wedding.
+            </p>
+          </div>
+        </div>
+
+        <div class="row couple">
+          <div class="col-lg-6">
+            <div class="row">
+              <div class="col-8 text-end">
+                <h3>Prasad</h3>
+                <p>
+                  Mr. calm and composed, a loving son who finds life’s meaning
+                  in friends and family. Known to lift everyone around him, he
+                  treasures his kin and never fails to bring a smile to those
+                  nearby.
+                </p>
+                <p>
+                  Son of Mrs. Swati Naik <br />
+                  & <br />
+                  Mr. Gajanan Naik
+                </p>
+              </div>
+              <div class="col-4">
+                <img
+                  src="img/husband.jpeg"
+                  alt="Husband"
+                  class="img-responsive rounded-circle"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Icon heart letak sini -->
+          <span class="heart"><i class="bi bi-heart-fill"></i></span>
+
+          <div class="col-lg-6">
+            <div class="row">
+              <div class="col-4">
+                <img
+                  src="img/wife.png"
+                  alt="Wife"
+                  class="img-responsive rounded-circle"
+                />
+              </div>
+              <div class="col-8">
+                <h3>Leena</h3>
+                <p>
+                  Ms. organised perfectionist, the apple of the family’s eye.
+                  Brimming with creativity and talent, she’ll spoil you with
+                  handcrafted gifts and lip‑smacking food.
+                </p>
+                <p>
+                  Daughter of Mrs. Jyoti Vegad <br />
+                  & <br />
+                  Mr. Naresh Kumar Vegad
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info about perkahwinan -->
+    <section id="info" class="info">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <h2>When Love Takes Center Stage</h2>
+            <p class="alamat">
+              Address: Treebo Greenpark Hotel, Mapusa, Panjim Highway, Guirim,
+              Mapusa, Goa
+            </p>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3843.3165147271493!2d73.80424167636271!3d15.574728985035398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfebcc90a1f4e3%3A0xf23f3bc22fc9552f!2sTreebo%20Green%20Park!5e0!3m2!1sen!2sin!4v1762107450600!5m2!1sen!2sin"
+              width="100%"
+              height="250"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <a
+              href="https://maps.app.goo.gl/JYA3Ru5niEPpVzho7"
+              target="_blank"
+              class="btn btn-light btn-sm my-3"
+              >Click to open the map</a
+            >
+            <p class="description">
+              It is hoped that the address and date will not be mistaken. If you
+              arrive at your destination but there are no signs of a wedding
+              taking place, it could be that you have the wrong schedule or the
+              wrong place.
+            </p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-4 gap-4">
+          <div class="event-card">
+            <h3 class="event-title">MUHURTA</h3>
+            <div class="event-divider"></div>
+            <div class="event-info">
+              <span>⏰ 11:38 AM</span>
+              <span>📅 Sunday, 23 November 2025</span>
+            </div>
+            <div class="event-divider"></div>
+            <p class="event-note">
+              ✨ As we tie the sacred knot, your blessings will make this moment
+              even more special.
+            </p>
+          </div>
+
+          <div class="event-card">
+            <h3 class="event-title">RECEPTION</h3>
+            <div class="event-divider"></div>
+            <div class="event-info">
+              <span>⏰ 1PM to 3PM</span>
+              <span>📅 Sunday, 23 November 2025</span>
+            </div>
+            <div class="event-divider"></div>
+            <p class="event-note">
+              🥂 Join us for laughter, music, and memories as we celebrate our
+              journey together.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Info -->
+
+    <!-- Story section -->
+    <section id="story" class="story">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <span>How Our Love Bloomed</span>
+            <h2>Our Story</h2>
+            <p>Our Storybook of Moments: From First Glance to Forever</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <ul class="timeline">
+              <li>
+                <div
+                  class="timeline-image"
+                  style="background-image: url(https://picsum.photos/302/302)"
+                ></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>When Stars Aligned</h3>
+                    <span>18th November 2021</span>
+                  </div>
+                  <div class="timeline-body">
+                    <p>
+                      On the magical night of November 18th, 2021, beneath the
+                      Leonids meteor shower, our paths crossed for the first
+                      time. With every falling star, it felt as though the
+                      universe was blessing our meeting, marking the start of a
+                      beautiful journey together.
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li class="timeline-inverted">
+                <div
+                  class="timeline-image"
+                  style="background-image: url(https://picsum.photos/300/300)"
+                ></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>Family Blessing</h3>
+                    <span>21st February 2023</span>
+                  </div>
+                  <div class="timeline-body">
+                    <p>
+                      Our friendship blossomed into something truly special over
+                      time. On February 21st, 2023, we took a beautiful step
+                      forward by sharing our feelings with our parents, who
+                      warmly gave their blessings and approval, marking the
+                      beginning of our journey toward forever together.
+                    </p>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div
+                  class="timeline-image"
+                  style="background-image: url(https://picsum.photos/301/301)"
+                ></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>The First Date, Official</h3>
+                    <span>12th March 2023</span>
+                  </div>
+                  <div class="timeline-body">
+                    On March 12th, 2023, we shared our first official lunch
+                    date, a moment that felt incredibly special and different.
+                    It marked the beginning of deeper conversations and a
+                    beautiful chapter in our journey together, full of hope and
+                    promise.
+                  </div>
+                </div>
+              </li>
+              <li class="timeline-inverted">
+                <div
+                  class="timeline-image"
+                  style="background-image: url(https://picsum.photos/301/301)"
+                ></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>Bridging our worlds</h3>
+                    <span>19th November 2023</span>
+                  </div>
+                  <div class="timeline-body">
+                    On November 19th, 2023, exactly two years after our first
+                    meeting, our parents met each other for the very first time.
+                    It was a warm and meaningful gathering where they discussed
+                    and embraced the union of our families, bringing us one step
+                    closer to our future together.
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div
+                  class="timeline-image"
+                  style="background-image: url(https://picsum.photos/301/301)"
+                ></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>The Perfect Proposal</h3>
+                    <span>25th May 2025</span>
+                  </div>
+                  <div class="timeline-body">
+                    On May 25th, 2025, surrounded by our families and close
+                    friends, we celebrated a beautiful moment when we officially
+                    committed to each other. It was a joyful occasion filled
+                    with love and shared promises, marking the beginning of our
+                    lifelong journey together.
+                  </div>
+                </div>
+              </li>
+              <li class="timeline-inverted">
+                <div
+                  class="timeline-image"
+                  style="background-image: url(https://picsum.photos/301/301)"
+                ></div>
+                <div class="timeline-panel">
+                  <div class="timeline-heading">
+                    <h3>Together Forever: Our Wedding Day</h3>
+                    <span>23rd November 2025</span>
+                  </div>
+                  <div class="timeline-body">
+                    On November 23rd, 2025, surrounded by our families, friends,
+                    and well-wishers, we unite in marriage to celebrate our love
+                    and commitment. It is a joyous day marking the start of our
+                    lifelong journey as partners, filled with hope, happiness,
+                    and shared dreams.
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Story section End -->
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+      <!-- Container to hold the gallery content -->
+      <div class="container">
+        <!-- Row for the gallery title and description, centered in the middle -->
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <!-- Subtitle and heading for the gallery -->
+            <span>Our Memories</span>
+            <h2>Gallery</h2>
+            <!-- Description text under the heading -->
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga,
+              itaque?
+            </p>
+          </div>
+        </div>
+
+        <!-- Row for the gallery images, with responsive column classes -->
+        <!-- The column classes control how many images are displayed per row based on screen size -->
+        <div
+          class="row row-cols-lg-4 row-cols-md-3 row-cols-sm-2 row-cols-1 justify-content-center"
+        >
+          <!-- Individual gallery item, repeated for each image -->
+          <div class="col mt-3">
+            <!-- Anchor tag for lightbox effect, linking to a larger version of the image -->
+            <a
+              href="https://picsum.photos/id/300/1200/768"
+              data-toggle="lightbox"
+              data-caption="1"
+              data-gallery="mygallery"
+            >
+              <!-- Image thumbnail, set to be fluid, full width, and rounded -->
+              <img
+                src="https://picsum.photos/id/300/300/400"
+                alt="1"
+                class="img-fluid w-100 rounded"
+              />
+            </a>
+          </div>
+
+          <!-- Repeat for each gallery item, changing the image source, caption, and lightbox attributes -->
+          <div class="col mt-3">
+            <a
+              href="https://picsum.photos/id/300/1200/768"
+              data-toggle="lightbox"
+              data-caption="2"
+              data-gallery="mygallery"
+            >
+              <img
+                src="https://picsum.photos/id/300/300/400"
+                alt="2"
+                class="img-fluid w-100 rounded"
+              />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a
+              href="https://picsum.photos/id/301/1200/768"
+              data-toggle="lightbox"
+              data-caption="3"
+              data-gallery="mygallery"
+            >
+              <img
+                src="https://picsum.photos/id/301/300/400"
+                alt="3"
+                class="img-fluid w-100 rounded"
+              />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a
+              href="https://picsum.photos/id/302/1200/768"
+              data-toggle="lightbox"
+              data-caption="4"
+              data-gallery="mygallery"
+            >
+              <img
+                src="https://picsum.photos/id/302/300/400"
+                alt="4"
+                class="img-fluid w-100 rounded"
+              />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a
+              href="https://picsum.photos/id/304/1200/768"
+              data-toggle="lightbox"
+              data-caption="5"
+              data-gallery="mygallery"
+            >
+              <img
+                src="https://picsum.photos/id/304/300/400"
+                alt="5"
+                class="img-fluid w-100 rounded"
+              />
+            </a>
+          </div>
+          <div class="col mt-3">
+            <a
+              href="https://picsum.photos/id/305/1200/768"
+              data-toggle="lightbox"
+              data-caption="6"
+              data-gallery="mygallery"
+            >
+              <img
+                src="https://picsum.photos/id/305/300/400"
+                alt="6"
+                class="img-fluid w-100 rounded"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gallery Section End -->
+
+    <!-- Attendance form section -->
+    <section id="rsvp" class="rsvp">
+      <div class="container">
+        <div class="row justify-content-center">
+          <!-- Column for the title and description of the form -->
+          <div class="col-md-8 col-10 text-center">
+            <h2>Confirmation of Attendance</h2>
+            <p>Fill out the form below to confirm attendance.</p>
+          </div>
+        </div>
+
+        <!-- Form for attendance confirmation -->
+        <!-- The form uses POST method to send data to a Google Script URL -->
+        <form
+          class="row row-cols-md-auto g-3 align-items-center justify-content-center"
+          method="POST"
+          action="https://script.google.com/macros/s/AKfycbwucNX9BvFm8UaWKyu6ug-nqAj0P1iqV3zfY9vBXZjPdkQvg_yEcG62uUEtSQ7_fM-1/exec"
+          id="my-form"
+        >
+          <!-- Input field for Name -->
+          <div class="col-12">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" name="name" />
+            </div>
+          </div>
+
+          <!-- Input field for Total (number of attendees) -->
+          <div class="col-12">
+            <div class="mb-3">
+              <label for="total" class="form-label">Total</label>
+              <input
+                type="number"
+                class="form-control"
+                id="total"
+                name="total"
+                min="1"
+                max="5"
+                length="1"
+                value="1"
+              />
+            </div>
+          </div>
+
+          <!-- Dropdown for confirming attendance status -->
+          <div class="col-12">
+            <div class="mb-3">
+              <label for="status" class="form-label">Confirm</label>
+              <select name="status" id="status" class="form-select">
+                <option selected>Choose</option>
+                <option value="attend">Attend</option>
+                <option value="not_attend">Absent</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Submit button to send the form data -->
+          <div class="col-12" style="margin-top: 35px">
+            <button class="btn btn-primary">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+    <!-- Attendance form end -->
+
+    <!-- Gift -->
+    <section id="gifts" class="gifts">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-8 col-10 text-center">
+            <span>CAPTURE THE MAGIC</span>
+            <h2>📸 Share the Love</h2>
+            <p>
+              Let your stories tell our story — tag us on Instagram 💫 <br />
+              We’d love to relive these memories through your eyes!
+            </p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center text-center">
+          <div class="col-md-6">
+            <ul class="instagram-handles">
+              <li>
+                <span class="heart">❤️</span>
+                <a
+                  href="http://instagram.com/unapologetically_unfunny/"
+                  target="_blank"
+                  >@unapologetically_unfunny</a
+                >
+              </li>
+              <li>
+                <span class="heart">❤️</span>
+                <a href="https://www.instagram.com/just_lee03/" target="_blank"
+                  >@just_lee03</a
+                >
+              </li>
+              <li>
+                <span class="heart">💕</span>
+                <a
+                  href="https://www.instagram.com/tipsy_tales__/"
+                  target="_blank"
+                  >@tipsy_tales__</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gift End -->
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col text-center">
+            <small class="block"
+              >&copy; 2025 Leena & Prasad's Big Day. All Rights Reserved.</small
+            >
+            <br />
+            <small class="block">Made with ❤ by the Groom.</small>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Audio Section -->
+    <div id="audio-container">
+      <!-- Audio element that automatically plays and loops the specified audio file -->
+      <audio id="song" autoplay loop>
+        <source src="audio/invitation_bgm.mp3" type="audio/mp3" />
+      </audio>
+
+      <!-- Wrapper for the audio icon, initially hidden (display: none) -->
+      <div class="audio-icon-wrapper" style="display: none">
+        <!-- Icon representing the audio status (initially a spinning disc icon) -->
+        <i class="bi bi-disc"></i>
+      </div>
+    </div>
+    <!-- Audio Section End -->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Lightbox Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.3/dist/index.bundle.min.js"></script>
+
+    <!-- Countdown tu set random sahaja -->
+    <script>
+      simplyCountdown(".simply-countdown", {
+        year: 2025, // required
+        month: 11, // required
+        day: 23, // required
+        hours: 11, // Default is 0 [0-23] integer
+        minutes: 38,
+        words: {
+          //words displayed into the countdown
+          days: { singular: "day", plural: "days" },
+          hours: { singular: "hour", plural: "hours" },
+          minutes: { singular: "minute", plural: "minutes" },
+          seconds: { singular: "second", plural: "seconds" },
+        },
+        plural: true, //use plurals
+      });
+    </script>
+
+    <!-- Solve problem when the website change to mobile screen for NavBar -->
+    <script>
+      // Select elements with the class "sticky-top" and "offcanvas"
+      const stickyTop = document.querySelector(".sticky-top");
+      const offcanvas = document.querySelector(".offcanvas");
+
+      // Event listener for when the offcanvas is shown
+      offcanvas.addEventListener("show.bs.offcanvas", function () {
+        // Change the overflow style of the sticky-top element to 'visible'
+        // This allows the sticky-top content to be fully displayed without being clipped
+        stickyTop.style.overflow = "visible";
+      });
+
+      // Event listener for when the offcanvas is hidden
+      offcanvas.addEventListener("hidden.bs.offcanvas", function () {
+        // Change the overflow style of the sticky-top element to 'hidden'
+        // This prevents the content from overflowing when the offcanvas is hidden
+        stickyTop.style.overflow = "hidden";
+      });
+    </script>
+
+    <!-- JavaScript to control scroll behavior and audio playback -->
+    <script>
+      // Select the root element, the audio icon wrapper, the icon inside the wrapper, and the audio element
+      const rootElement = document.querySelector(":root");
+      const audioIconWrapper = document.querySelector(".audio-icon-wrapper");
+      const audioIcon = document.querySelector(".audio-icon-wrapper i");
+      const song = document.querySelector("#song");
+      let isPlaying = false; // Variable to track whether the audio is playing or not
+
+      // Function to disable scrolling
+      function disableScroll() {
+        scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        scrollLeft = window.pageXOffset || document.documentElement.scrollLeft;
+
+        // Prevent scrolling by locking the scroll position
+        window.onscroll = function () {
+          window.scrollTo(scrollTop, scrollLeft);
+        };
+
+        // Set the scroll behavior to 'auto' to prevent smooth scrolling during the lock
+        rootElement.style.scrollBehavior = "auto";
+      }
+
+      // Function to enable scrolling
+      function enableScroll() {
+        window.onscroll = function () {}; // Unlock scrolling
+        rootElement.style.scrollBehavior = "smooth"; // Re-enable smooth scrolling
+        playAudio(); // Start playing the audio when scrolling is enabled
+      }
+
+      // Function to play audio and display the audio icon
+      function playAudio() {
+        song.volume = 0.2; // Set the audio volume to 10%
+        audioIconWrapper.style.display = "flex"; // Show the audio icon wrapper
+        song.play(); // Start playing the audio
+        isPlaying = true; // Update the state to indicate audio is playing
+      }
+
+      // Toggle audio playback when the audio icon is clicked
+      audioIconWrapper.onclick = function () {
+        if (isPlaying) {
+          song.pause(); // Pause the audio if it is playing
+          audioIcon.classList.remove("bi-disc"); // Remove disc icon
+          audioIcon.classList.add("bi-pause-circle"); // Show pause icon
+        } else {
+          song.play(); // Play the audio if it is paused
+          audioIcon.classList.add("bi-disc"); // Show disc icon
+          audioIcon.classList.remove("bi-pause-circle"); // Remove pause icon
+        }
+
+        isPlaying = !isPlaying; // Toggle the playing state
+      };
+
+      // Uncomment the following lines if you want to disable scroll until the audio starts playing
+      // if (!localStorage.getItem('opened')) {
+      //   disableScroll();
+      // }
+
+      disableScroll(); // Initially disable scrolling
+    </script>
+
+    <!-- The user isn't redirected to the webapp after submit form -->
+    <script>
+      // Wait until the entire page is fully loaded
+      window.addEventListener("load", function () {
+        // Select the form element with the ID "my-form"
+        const form = document.getElementById("my-form");
+
+        // Add an event listener for the form's submit event
+        form.addEventListener("submit", function (e) {
+          // Prevent the form from submitting the usual way and reloading the page
+          e.preventDefault();
+
+          // Collect all form data into a FormData object
+          const data = new FormData(form);
+
+          // Get the URL from the form's action attribute
+          const action = e.target.action;
+
+          // Send the form data to the server using the fetch API
+          fetch(action, {
+            method: "POST", // Use the POST method for the request
+            body: data, // Send the form data in the request body
+          }).then(() => {
+            // Show an alert to the user once the form is successfully submitted
+            alert("Confirmation was successfully sent!");
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
